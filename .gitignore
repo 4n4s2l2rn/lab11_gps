@@ -1,0 +1,24 @@
+# ──────────────────────────────────────────────
+# .gitignore – Lab11 GPS Maps
+# ──────────────────────────────────────────────
+
+# ⚠️  CLÉ API – NE JAMAIS COMMITTER !
+app/src/main/res/values/google_maps_api.xml
+
+# ── Gradle ────────────────────────────────────
+.gradle/
+build/
+app/build/
+local.properties
+
+# ── Android Studio ────────────────────────────
+*.iml
+.idea/
+*.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ── Keystore ──────────────────────────────────
+*.jks
+*.keystore

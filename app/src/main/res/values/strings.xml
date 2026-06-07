@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Lab11 GPS Maps</string>
+    <string name="title_activity_maps">Carte GPS</string>
+
+    <!-- Dialogues -->
+    <string name="gps_disabled_title">GPS désactivé</string>
+    <string name="gps_disabled_message">Le GPS est nécessaire pour afficher votre position. Voulez-vous l\'activer ?</string>
+    <string name="btn_activate">Activer</string>
+    <string name="btn_cancel">Annuler</string>
+
+    <!-- Toasts -->
+    <string name="permission_denied_msg">Permission de localisation refusée.</string>
+    <string name="location_unavailable_msg">Localisation non disponible.</string>
+</resources>
